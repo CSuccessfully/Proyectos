@@ -1,0 +1,67 @@
+{
+  "name": "CarbonProfile",
+  "type": "object",
+  "properties": {
+    "transporte_auto_km_semana": {
+      "type": "number",
+      "description": "Kilómetros en auto por semana"
+    },
+    "transporte_publico_horas_semana": {
+      "type": "number",
+      "description": "Horas en transporte público por semana"
+    },
+    "vuelos_al_ano": {
+      "type": "number",
+      "description": "Número de vuelos al año"
+    },
+    "electricidad_kwh_mes": {
+      "type": "number",
+      "description": "Consumo eléctrico mensual en kWh"
+    },
+    "gas_uso": {
+      "type": "string",
+      "enum": [
+        "ninguno",
+        "bajo",
+        "medio",
+        "alto"
+      ],
+      "description": "Uso de gas"
+    },
+    "comidas_carne_semana": {
+      "type": "number",
+      "description": "Comidas con carne por semana"
+    },
+    "desperdicio_comida": {
+      "type": "string",
+      "enum": [
+        "bajo",
+        "medio",
+        "alto"
+      ],
+      "description": "Nivel de desperdicio de comida"
+    },
+    "compras_ropa_mes": {
+      "type": "number",
+      "description": "Prendas de ropa compradas al mes"
+    },
+    "reciclaje": {
+      "type": "boolean",
+      "description": "Practica reciclaje regularmente"
+    },
+    "huella_anual_kg": {
+      "type": "number",
+      "description": "Huella de carbono anual calculada en kg"
+    },
+    "huella_mensual_kg": {
+      "type": "number",
+      "description": "Huella de carbono mensual en kg"
+    },
+    "fecha_calculo": {
+      "type": "string",
+      "format": "date",
+      "description": "Fecha del cálculo"
+    }
+  },
+  "required": []
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Activity",
+  "type": "object",
+  "properties": {
+    "tipo": {
+      "type": "string",
+      "enum": [
+        "transporte_bici",
+        "transporte_caminata",
+        "transporte_publico",
+        "transporte_compartido",
+        "reciclaje",
+        "ahorro_energia",
+        "comida_vegetariana",
+        "comida_vegana",
+        "compra_local",
+        "reutilizar",
+        "ahorro_agua",
+        "plantar_arbol"
+      ],
+      "description": "Tipo de actividad eco-friendly"
+    },
+    "descripcion": {
+      "type": "string",
+      "description": "Descripción de la actividad"
+    },
+    "distancia_km": {
+      "type": "number",
+      "description": "Distancia en km (para transporte)"
+    },
+    "cantidad": {
+      "type": "number",
+      "description": "Cantidad o unidades"
+    },
+    "co2_ahorrado": {
+      "type": "number",
+      "description": "Kg de CO2 ahorrados con esta actividad"
+    },
+    "puntos_ganados": {
+      "type": "number",
+      "description": "Puntos ganados por esta actividad"
+    },
+    "fecha": {
+      "type": "string",
+      "format": "date",
+      "description": "Fecha de la actividad"
+    },
+    "foto_url": {
+      "type": "string",
+      "description": "URL de foto opcional"
+    }
+  },
+  "required": [
+    "tipo",
+    "fecha"
+  ]
+}

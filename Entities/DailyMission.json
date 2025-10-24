@@ -1,0 +1,62 @@
+{
+  "name": "DailyMission",
+  "type": "object",
+  "properties": {
+    "titulo": {
+      "type": "string",
+      "description": "Título de la misión"
+    },
+    "descripcion": {
+      "type": "string",
+      "description": "Descripción detallada"
+    },
+    "tipo_actividad": {
+      "type": "string",
+      "description": "Tipo de actividad requerida"
+    },
+    "meta_cantidad": {
+      "type": "number",
+      "description": "Cantidad a alcanzar"
+    },
+    "recompensa_puntos": {
+      "type": "number",
+      "description": "Puntos de recompensa"
+    },
+    "recompensa_extra": {
+      "type": "string",
+      "description": "Recompensa adicional"
+    },
+    "dificultad": {
+      "type": "string",
+      "enum": [
+        "facil",
+        "media",
+        "dificil",
+        "extrema"
+      ],
+      "description": "Nivel de dificultad"
+    },
+    "fecha": {
+      "type": "string",
+      "format": "date",
+      "description": "Fecha de la misión"
+    },
+    "completada_por": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [],
+      "description": "Emails de usuarios que completaron"
+    },
+    "icono": {
+      "type": "string",
+      "description": "Emoji o icono de la misión"
+    }
+  },
+  "required": [
+    "titulo",
+    "descripcion",
+    "fecha"
+  ]
+}

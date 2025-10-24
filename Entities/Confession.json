@@ -1,0 +1,51 @@
+{
+  "name": "Confession",
+  "type": "object",
+  "properties": {
+    "texto": {
+      "type": "string",
+      "description": "Texto de la confesión"
+    },
+    "categoria": {
+      "type": "string",
+      "enum": [
+        "fail_eco",
+        "logro_secreto",
+        "culpa",
+        "motivacion",
+        "reto"
+      ],
+      "description": "Categoría de la confesión"
+    },
+    "likes": {
+      "type": "number",
+      "default": 0,
+      "description": "Número de likes"
+    },
+    "comentarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "texto": {
+            "type": "string"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "default": [],
+      "description": "Comentarios anónimos"
+    },
+    "universidad": {
+      "type": "string",
+      "description": "Universidad del confesor (para filtrar)"
+    }
+  },
+  "required": [
+    "texto",
+    "categoria"
+  ]
+}

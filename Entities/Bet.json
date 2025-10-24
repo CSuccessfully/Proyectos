@@ -1,0 +1,81 @@
+{
+  "name": "Bet",
+  "type": "object",
+  "properties": {
+    "creador_email": {
+      "type": "string",
+      "description": "Email del creador de la apuesta"
+    },
+    "creador_nombre": {
+      "type": "string",
+      "description": "Nombre del creador"
+    },
+    "retador_email": {
+      "type": "string",
+      "description": "Email del retador"
+    },
+    "retador_nombre": {
+      "type": "string",
+      "description": "Nombre del retador"
+    },
+    "desafio": {
+      "type": "string",
+      "description": "Descripción del desafío"
+    },
+    "tipo_meta": {
+      "type": "string",
+      "enum": [
+        "co2_ahorro",
+        "puntos",
+        "actividades",
+        "racha"
+      ],
+      "description": "Tipo de meta a alcanzar"
+    },
+    "meta_valor": {
+      "type": "number",
+      "description": "Valor de la meta"
+    },
+    "apuesta_puntos": {
+      "type": "number",
+      "description": "Puntos en juego"
+    },
+    "fecha_inicio": {
+      "type": "string",
+      "format": "date"
+    },
+    "fecha_fin": {
+      "type": "string",
+      "format": "date"
+    },
+    "estado": {
+      "type": "string",
+      "enum": [
+        "pendiente",
+        "aceptada",
+        "en_progreso",
+        "completada",
+        "cancelada"
+      ],
+      "default": "pendiente"
+    },
+    "ganador_email": {
+      "type": "string",
+      "description": "Email del ganador"
+    },
+    "progreso_creador": {
+      "type": "number",
+      "default": 0
+    },
+    "progreso_retador": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "creador_email",
+    "desafio",
+    "tipo_meta",
+    "meta_valor"
+  ]
+}
